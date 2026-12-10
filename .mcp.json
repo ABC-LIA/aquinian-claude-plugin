@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aquinian": {
+      "type": "http",
+      "url": "https://method.aquinian.com/mcp"
+    }
+  }
+}

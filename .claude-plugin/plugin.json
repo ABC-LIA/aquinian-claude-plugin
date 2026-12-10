@@ -1,0 +1,20 @@
+{
+  "name": "aquinian",
+  "displayName": "Aquinian",
+  "version": "0.1.0",
+  "description": "Thomistic study worked through the Aquinian method server: Summa English and Latin lookups with receipts, quotation checks, and answer shapes. Needs an existing Aquinian licence.",
+  "author": {
+    "name": "FIA Labs (Federated Intel AI LLC)",
+    "email": "support@federatedintel.ai",
+    "url": "https://aquinian.com"
+  },
+  "homepage": "https://aquinian.com",
+  "license": "Proprietary",
+  "keywords": [
+    "aquinas",
+    "thomism",
+    "theology",
+    "philosophy",
+    "summa"
+  ]
+}
